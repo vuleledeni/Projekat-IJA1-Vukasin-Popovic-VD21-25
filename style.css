@@ -1,0 +1,48 @@
+body{
+    background-color: sandybrown;
+}
+h1{ 
+    color: black;
+}
+h2{
+    color: black;
+}
+#h2-1{
+    color: rgb(61, 114, 8);
+}
+a:link{
+    color: rgb(0, 42, 90);
+}
+a:hover{
+color:rgb(64, 64, 184);
+font-size: 1.5em;
+}
+td:hover{
+    color: tomato;
+}
+th{
+background-color: crimson;
+animation-name: sareno;
+animation-duration: 2s;
+animation-iteration-count: infinite;
+}
+#slikafest{
+
+animation-name: grow;
+animation-duration: 2s;
+}
+@keyframes grow{
+    50%{transform: scale(2,2);}
+}
+@keyframes shirnk{
+    50%{transform: scale(0.5,0.5);}
+}
+@keyframes sareno{
+    0%{background-color: crimson;}
+    20%{background-color: rgb(255, 115, 0);}
+    40%{background-color: rgb(238, 255, 0);}
+    60%{background-color: rgb(0, 255, 42);}
+    80%{background-color: rgb(0, 183, 255);}
+    100%{background-color: rgb(234, 0, 255);}
+}
+    
